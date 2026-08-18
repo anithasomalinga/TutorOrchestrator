@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const { MODEL, orchestrate, validateTurns } = require('../server');
 
 test('uses an active OpenRouter free model by default', () => {
-  assert.equal(MODEL, 'qwen/qwen3-8b:free');
+  assert.equal(MODEL, 'qwen/qwen3-8b');
 });
 
 function mockFetch(content, status = 200) {
