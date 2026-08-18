@@ -2,9 +2,11 @@
 
 A kid-friendly tutor team that routes each question to the relevant Science Scout, Math Coach, and English Guide. It runs as one Node.js server: the same process serves the web app and makes the single model request.
 
-## Run it
+## Run locally
 
 Requirements: Node.js 18 or newer.
+
+Use this command for local development:
 
 ```bash
 npm start
