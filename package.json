@@ -1,0 +1,14 @@
+{
+  "name": "tutor-orchestrator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A single-server kid-friendly tutor orchestrator.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

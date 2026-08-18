@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrightBridge Tutor</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="brand-mark" aria-hidden="true">✦</div>
+      <div>
+        <p class="eyebrow">BRIGHTBRIDGE CLASSROOM</p>
+        <h1>Ask your tutor team.</h1>
+        <p class="hero-copy">One curious question. The right helpers, in the right order.</p>
+      </div>
+      <div class="orbit" aria-hidden="true"><span>?</span></div>
+    </header>
+
+    <section class="workspace" aria-label="Tutor workspace">
+      <aside class="control-panel">
+        <div class="panel-heading">
+          <p class="eyebrow">YOUR TEAM</p>
+          <h2>Choose helpers</h2>
+        </div>
+        <p class="hint">Switch a subject on when you want that helper in the room.</p>
+        <div class="agent-list">
+          <label class="agent-toggle science"><input type="checkbox" name="agent" value="science" checked><span class="agent-icon">⚗</span><span><strong>Science Scout</strong><small>Nature, space & why</small></span><span class="switch" aria-hidden="true"></span></label>
+          <label class="agent-toggle math"><input type="checkbox" name="agent" value="math" checked><span class="agent-icon">∑</span><span><strong>Math Coach</strong><small>Numbers, shapes & puzzles</small></span><span class="switch" aria-hidden="true"></span></label>
+          <label class="agent-toggle english"><input type="checkbox" name="agent" value="english" checked><span class="agent-icon">Aa</span><span><strong>English Guide</strong><small>Words, stories & writing</small></span><span class="switch" aria-hidden="true"></span></label>
+        </div>
+        <div id="connection-status" class="connection-status" aria-live="polite"><span class="status-dot"></span><span>Provider ready</span></div>
+      </aside>
+
+      <section class="chat-panel" aria-label="Tutor conversation">
+        <div id="conversation" class="conversation">
+          <div class="welcome"><span class="welcome-star" aria-hidden="true">✦</span><h2>What are you wondering about?</h2><p>Try “Why is the sky blue?” or “Can you help me with 3 × 4?”</p></div>
+        </div>
+        <div id="error" class="error" role="alert" hidden></div>
+        <form id="chat-form" class="chat-form">
+          <label class="sr-only" for="prompt">Your question</label>
+          <textarea id="prompt" rows="2" maxlength="2000" placeholder="Type your question here..." required></textarea>
+          <button type="submit" id="send-button"><span>Send question</span><span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="call-note"><span class="pulse"></span> One coordinated tutor call per question</p>
+      </section>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
